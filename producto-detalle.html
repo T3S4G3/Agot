@@ -1,0 +1,109 @@
+sta<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del Producto - Tienda de Ropa Agot</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo-link"><h1 class="logo">Agot</h1></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="acerca.html">Acerca de</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="producto-detalle">
+        <div class="container">
+            <div class="producto-info">
+                <div class="imagen-container">
+                    <img id="producto-imagen" src="" alt="Producto">
+                </div>
+                <div class="detalles">
+                    <h2 id="producto-nombre">Nombre del Producto</h2>
+                    <p id="producto-precio">Precio</p>
+                    <p id="producto-descripcion">Descripción detallada del producto. Aquí puedes incluir información sobre materiales, tallas disponibles, cuidados, etc.</p>
+                    <div class="opciones">
+                        <label for="talla">Talla:</label>
+                        <select id="talla">
+                            <option value="S">S</option>
+                            <option value="M">M</option>
+                            <option value="L">L</option>
+                            <option value="XL">XL</option>
+                        </select>
+                        <label for="cantidad">Cantidad:</label>
+                        <input type="number" id="cantidad" value="1" min="1">
+                    </div>
+                    <button id="btn-comprar" class="btn">Comprar Ahora</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Tienda de Ropa Agot. Todos los derechos reservados.</p>
+            <p>Contacto: info@agot.com</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Script para cargar detalles del producto basado en el parámetro de la URL
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const productId = urlParams.get('id');
+
+            // Datos de productos (en un proyecto real, esto vendría de una base de datos)
+            const productos = {
+                1: {
+                    nombre: 'Vestido Agot',
+                    precio: 'S/. 89.00',
+                    imagen: 'Images/Vestido elegante.png',
+                    descripcion: 'Un vestido elegante perfecto para ocasiones especiales. Hecho con tela de alta calidad que garantiza comodidad y estilo.'
+                },
+                2: {
+                    nombre: 'Blusa Moderna',
+                    precio: 'S/. 49.00',
+                    imagen: 'Images/Blusa negra.png',
+                    descripcion: 'Blusa moderna con diseño contemporáneo. Ideal para el día a día o para combinar con tus prendas favoritas.'
+                },
+                3: {
+                    nombre: 'Pantalones Clásicos',
+                    precio: 'S/. 95.00',
+                    imagen: 'Images/Jean negro nuevo.png',
+                    descripcion: 'Pantalones clásicos versátiles. Perfectos para el trabajo o salidas casuales.'
+                },
+                4: {
+                    nombre: 'Accesorio Minimal',
+                    precio: 'S/.45.00',
+                    imagen: 'Images/Pulsera negra.webp',
+                    descripcion: 'Accesorio minimalista que añade un toque de elegancia a cualquier outfit.'
+                }
+            };
+
+            if (productId && productos[productId]) {
+                const producto = productos[productId];
+                document.getElementById('producto-nombre').textContent = producto.nombre;
+                document.getElementById('producto-precio').textContent = producto.precio;
+                document.getElementById('producto-imagen').src = producto.imagen;
+                document.getElementById('producto-descripcion').textContent = producto.descripcion;
+            }
+
+            // Manejar el clic en el botón de comprar
+            document.getElementById('btn-comprar').addEventListener('click', function() {
+                alert('¡Gracias por tu compra! Esta funcionalidad se implementará completamente en futuras versiones.');
+            });
+        });
+    </script>
+</body>
+</html>

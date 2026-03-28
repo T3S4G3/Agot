@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Ropa Agot</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Agot</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="acerca.html">Acerca de</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Tienda de ropa</h2>
+            <p>Descubre colecciones inspiradas en las tendencias más sofisticadas.</p>
+            <a href="#productos" class="btn">Explorar Colección</a>
+        </div>
+    </section>
+
+    <section id="productos" class="productos">
+        <div class="container">
+            <h2>Nuestros Productos</h2>
+            <div class="grid">
+                <a href="producto-detalle.html?id=1" class="producto-link">
+                    <div class="producto">
+                        <img src="Images/Vestido elegante.png" alt="Vestido Pastel">
+                        <h3>Vestido Agot</h3>
+                        <p>S/. 89.00</p>
+                    </div>
+                </a>
+                <a href="producto-detalle.html?id=2" class="producto-link">
+                    <div class="producto">
+                        <img src="Images/Blusa negra.png" alt="Blusa Moderna">
+                        <h3>Blusa Moderna</h3>
+                        <p>S/. 49.00</p>
+                    </div>
+                </a>
+                <a href="producto-detalle.html?id=3" class="producto-link">
+                    <div class="producto">
+                        <img src="Images/Jean negro nuevo.png" alt="Pantalones Clásicos">
+                        <h3>Pantalones Clásicos</h3>
+                        <p>S/. 99.00</p>
+                    </div>
+                </a>
+                <a href="producto-detalle.html?id=4" class="producto-link">
+                    <div class="producto">
+                        <img src="Images/Pulsera negra.webp" alt="Accesorio Minimal">
+                        <h3>Accesorio Pulsera</h3>
+                        <p>S/. 19.00</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="acerca" class="acerca">
+        <div class="container">
+            <h2>Acerca de Nosotros</h2>
+            <p>Inspirados en las casas de moda más prestigiosas, ofrecemos prendas que combinan elegancia, comodidad y estilo contemporáneo.</p>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <div class="container">
+            <p>&copy; 2025 Tienda de Ropa Agot. Todos los derechos reservados.</p>
+            <p>Contacto: paramaria9@gmail.com</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
